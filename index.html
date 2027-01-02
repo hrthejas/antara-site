@@ -3,18 +3,90 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Antara — a private memory for your iPhone</title>
-<link rel="stylesheet" href="style.css">
+<title>Antara: a private memory for your phone</title>
+<meta name="description" content="Save links, photos, PDFs and voice notes, then ask about them in your own words. Read and answered on your phone.">
+<meta name="theme-color" content="#2c2850">
+<meta property="og:title" content="Antara: a private memory for your phone">
+<meta property="og:description" content="Save links, photos, PDFs and voice notes, then ask about them in your own words. Read and answered on your phone.">
+<meta property="og:image" content="https://antara.me/img/share.jpg">
+<link rel="icon" href="img/icon-64.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="site.css">
 </head>
-<body>
-<main>
-<h1>Antara</h1>
-<p>A private memory for your iPhone. Save links, photos, PDFs, voice notes and notes, then ask about them in your
-own words. Everything is read and answered on your phone, with Apple Intelligence.</p>
-<ul>
-<li><a href="support.html">Support</a></li>
-<li><a href="privacy.html">Privacy Policy</a></li>
-</ul>
+<body class="home">
+<div class="dusk">
+<header class="top"><a class="brand" href="./"><img src="img/icon-180.png" alt="" width="40" height="40">antara</a>
+<nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav></header>
+<svg class="birds" viewBox="0 0 130 60" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 24q9-10 17 0q8-10 17 0M52 12q8-9 15 0q7-9 15 0M70 44q9-10 17 0q8-10 17 0"/></svg>
+<svg class="scene" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true"><path fill="#a8657a" d="M0 170Q180 90 380 150T760 120T1120 150T1440 100V400H0z"/><path fill="#5d3f63" d="M0 240Q240 160 480 220T940 200T1440 210V400H0z"/><path fill="#2b2440" d="M0 310Q300 240 640 290T1440 270V400H0z"/><path fill="#0c1218" d="M0 370Q360 320 760 352T1440 340V400H0z"/></svg>
+<main class="open">
+<div><h1>Save anything. Ask anything.</h1>
+<p>Antara remembers the links, photos, PDFs and voice notes you give it. Ask in your own words, and it answers from what you saved, all on your phone.</p>
+<a class="get" href="https://apps.apple.com/app/id6845596939">Download on the App Store</a>
+<small>Free for iPhone and iPad. Android is being tested.</small></div>
+<div class="phone"><img src="img/home.jpg" alt="Antara’s Home: good evening, a saved weekend in Kyoto to pick up again, and recent saves with their pictures" width="660" height="1435"></div>
 </main>
+</div>
+
+<section class="night">
+<h2>Ask the way you’d ask a friend</h2>
+<p class="lead">Try one. These are sample saves, and each answer shows the save it came from.</p>
+<div class="ask">
+<div class="q">
+<button type="button" aria-pressed="true" aria-controls="a1">What’s planned for Saturday in Kyoto?</button>
+<button type="button" aria-pressed="false" aria-controls="a2">Which film did Ananya recommend?</button>
+<button type="button" aria-pressed="false" aria-controls="a3">How much was the coffee maker?</button>
+<button type="button" aria-pressed="false" aria-controls="a4">When is my dentist appointment?</button>
+</div>
+<div aria-live="polite">
+<div class="answer" id="a1">Saturday, 12 June
+<dl><dt>8:00 am</dt><dd>Fushimi Inari Shrine</dd><dt>12:30 pm</dt><dd>Lunch at Nishiki Market</dd><dt>5:00 pm</dt><dd>Walk along the Kamo River</dd></dl>
+<div class="from"><img src="img/s-kyoto.jpg" alt=""><div>A weekend in Kyoto<span>Trip, from Ananya</span></div></div></div>
+<div class="answer" id="a2" hidden>Ananya recommended <b>The Last Night Train</b>.
+<div class="from"><img src="img/s-film.jpg" alt=""><div>The Last Night Train<span>Film, from Ananya</span></div></div></div>
+<div class="answer" id="a3" hidden>It’s <b>₹3,499</b>.
+<div class="from"><img src="img/s-coffee.jpg" alt=""><div>Glass pour-over coffee maker<span>Product, from Karan</span></div></div></div>
+<div class="answer" id="a4" hidden>I couldn’t find that in your saves.
+<div class="from"><div>No guessing<span>If nothing you saved has the answer, Antara says so.</span></div></div></div>
+</div>
+</div>
+<div class="joined">
+<div><h2>See how it all connects</h2>
+<p class="lead">The friend who told you about the ramen place also told you about a book. Antara links the people, places and things in your saves, so finding one leads you to the rest.</p></div>
+<div class="phone"><img src="img/entities.jpg" alt="A map of names in Antara: people, places and saves joined by lines" width="660" height="1435"></div>
+</div>
+<i class="star" aria-hidden="true"></i>
+</section>
+<div class="dawn"></div>
+
+<section class="morning">
+<h2>Everything you meant to come back to</h2>
+<p class="lead">Share to Antara from any app, take a photo or just say it out loud. It reads each save and files it for you.</p>
+<div class="row">
+<figure><div class="phone"><img src="img/list.jpg" alt="The list of saves, newest first, each with its picture" width="660" height="1435"></div><figcaption>Find a save by what it is, who told you about it, or a word inside it.</figcaption></figure>
+<figure><div class="phone"><img src="img/save.jpg" alt="One save: a weekend in Kyoto, with its picture, a summary and who recommended it" width="660" height="1435"></div><figcaption>Open one to ask about it, add a note or link, or share it.</figcaption></figure>
+<figure><div class="phone"><img src="img/discover.jpg" alt="Discover: collections of films, places, books, products, recipes and travel" width="660" height="1435"></div><figcaption>Browse films, books, recipes and places, already sorted.</figcaption></figure>
+</div>
+<div class="stay">
+<h2>What you save stays with you</h2>
+<div><p>Your saves are read, searched and answered on your phone. There is no Antara server, no account with us, no ads and no tracking. We never see what you save or what you ask.</p>
+<p>Some things do use the internet, such as opening a link you save, or looking up a film’s details if you turn that on. The <a href="privacy.html">privacy policy</a> lists every one.</p>
+<p>On iPhone and iPad you can back up to your own iCloud, encrypted before it leaves your device.</p></div>
+</div>
+<div class="devices">
+<div class="tablet"><img src="img/ipad.jpg" alt="Antara’s Discover page on an iPad" width="1100" height="1467"></div>
+<div><h2>On iPhone and iPad</h2>
+<p>Needs iOS 26 or iPadOS 26. Written answers use Apple Intelligence on devices that have it, or a model you choose to download. <a href="support.html">What your phone needs</a></p>
+<a class="get" href="https://apps.apple.com/app/id6845596939">Download on the App Store</a></div>
+</div>
+</section>
+<footer class="foot"><span>Antara</span><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="mailto:support@antara.me">support@antara.me</a></footer>
+<script>
+const all = [...document.querySelectorAll('.ask button')];
+all.forEach(b => b.onclick = () => all.forEach(o => {
+  const on = o === b, a = document.getElementById(o.getAttribute('aria-controls'));
+  o.setAttribute('aria-pressed', on); a.hidden = !on; a.classList.toggle('new', on);
+}));
+</script>
 </body>
 </html>

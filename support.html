@@ -3,40 +3,63 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Antara — Support</title>
-<link rel="stylesheet" href="style.css">
+<title>Antara: Support</title>
+<meta name="description" content="What Antara needs, how saving, backup and deleting work, and how to reach us.">
+<meta name="theme-color" content="#2c2850">
+<meta property="og:title" content="Antara: Support">
+<meta property="og:description" content="What Antara needs, how saving, backup and deleting work, and how to reach us.">
+<meta property="og:image" content="https://antara.me/img/share.jpg">
+<link rel="icon" href="img/icon-64.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="site.css">
 </head>
-<body>
-<main>
-<header><a href="./">Antara</a></header>
+<body class="page">
+<div class="sky">
+<header class="top"><a class="brand" href="./"><img src="img/icon-180.png" alt="" width="40" height="40">antara</a>
+<nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav></header>
+<svg class="birds" viewBox="0 0 130 60" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 24q9-10 17 0q8-10 17 0M52 12q8-9 15 0q7-9 15 0M70 44q9-10 17 0q8-10 17 0"/></svg>
 <h1>Support</h1>
-<p>Something not working, or an idea? Email <a href="mailto:support@antara.me">support@antara.me</a>.
+<p>Answers to common questions, and how to reach us.</p>
+<svg class="scene" viewBox="0 0 1440 84" preserveAspectRatio="none" aria-hidden="true"><path fill="#5d3f63" d="M0 40Q240 0 520 30T1000 22T1440 26V84H0z"/><path d="M0 66Q360 34 760 58T1440 50V84H0z"/></svg>
+</div>
+<div class="read">
+<aside aria-label="On this page">
+<a href="#what-does-antara-need">What does Antara need?</a>
+<a href="#is-anything-i-save-uploaded">Is anything I save uploaded?</a>
+<a href="#where-do-the-details-of-films-books-and-songs-come-from">Where do the details of films, books and songs come from?</a>
+<a href="#how-do-i-save-something">How do I save something?</a>
+<a href="#how-do-backup-and-restore-work">How do backup and restore work?</a>
+<a href="#what-are-the-downloadable-models">What are the downloadable models?</a>
+<a href="#how-do-i-delete-everything">How do I delete everything?</a>
+</aside>
+<main><p>Something not working, or an idea? Email <a href="mailto:support@antara.me">support@antara.me</a>.
 Say which phone you have and its iOS or Android version; a screenshot helps. Please don't send the content of your saves
 unless you want to.</p>
 
-<h2>What does Antara need?</h2>
+<h2 id="what-does-antara-need">What does Antara need?</h2>
 <p>An iPhone with iOS 26 or an iPad with iPadOS 26, or later. Answers are written by Apple Intelligence, which needs a device
 that supports it (iPhone 15 Pro and later; iPads with an M1 or A17 Pro chip and later) with Apple Intelligence turned on in Settings. Without it, Antara still saves and searches,
 and shows the saves that match your question instead of a written answer.</p>
 <p>Or a phone with Android 8 or later. Answers are written by Gemini Nano, which only some phones have, mostly recent
-flagships. On others, Antara saves and searches, and shows the saves that match your question.</p>
+flagships. From version 2.0, other phones with enough memory can download a model in Settings instead. Without one, Antara saves
+and searches, and shows the saves that match your question.</p>
 
-<h2>Is anything I save uploaded?</h2>
+<h2 id="is-anything-i-save-uploaded">Is anything I save uploaded?</h2>
 <p>No. Saves, questions and answers stay on your phone. The only exceptions are things you turn on or tap yourself: iCloud
 backup on iPhone and iPad (encrypted before it leaves them), downloading an optional model, and Pull public info, which sends titles
 of films, books and songs to Wikidata, and titles, authors or ISBNs of books to Open Library. Antara sends nothing to any AI service.
 The <a href="privacy.html">privacy policy</a> lists every case.</p>
 
-<h2>Where do the details of films, books and songs come from?</h2>
+<h2 id="where-do-the-details-of-films-books-and-songs-come-from">Where do the details of films, books and songs come from?</h2>
 <p>From the page you saved and, if you turn on Pull public info in Settings, from Wikidata and Open Library. Both are free and
 can be edited by anyone, so a detail can be wrong. If a save was matched to the wrong one, open it and choose the right one, or
 keep only what you saved.</p>
 
-<h2>How do I save something?</h2>
+<h2 id="how-do-i-save-something">How do I save something?</h2>
 <p>Use the Share button in any app (Safari, Photos, Files, YouTube…) and pick Antara, or add a note, photo, PDF
 or voice note from inside the app.</p>
 
-<h2>How do backup and restore work?</h2>
+<h2 id="how-do-backup-and-restore-work">How do backup and restore work?</h2>
 <p>On iPhone, turn on backup in Settings. Your saves are encrypted on the phone and kept in your own iCloud. On a new iPhone,
 sign in with the same Apple ID, let iCloud Keychain sync, then choose Restore in Antara's backup settings.</p>
 <p>An iPhone and an iPad don't sync, and each keeps a backup of its own. In the backup settings of one you can bring in the saves
@@ -44,16 +67,16 @@ from the other's backup.</p>
 <p>On Android, Settings › Backup &amp; export makes a file locked with your own password, kept where you choose. Restore it from
 the same page.</p>
 
-<h2>What are the downloadable models?</h2>
+<h2 id="what-are-the-downloadable-models">What are the downloadable models?</h2>
 <p>Optional, on iPhone in Settings › Intelligence: a model that finds saves by meaning in many languages, one that ranks
 results better, and Gemma, an open model that answers instead of Apple Intelligence. They download once over
-Wi-Fi from Hugging Face and run on your phone. Each says its size first, and you can delete it any time. On Android there is one, Better search, also in Settings.</p>
+Wi-Fi from Hugging Face and run on your phone. Each says its size first, and you can delete it any time. On Android there is
+Better search and, on phones without Gemini Nano, a model that answers, both also in Settings.</p>
 
-<h2>How do I delete everything?</h2>
+<h2 id="how-do-i-delete-everything">How do I delete everything?</h2>
 <p>Settings › Delete account (iPhone) or Forget everything (Android) erases every save and setting on the phone. Delete the iCloud backup from the backup
-settings. Deleting the app also removes everything it stored.</p>
-
-<footer>Antara · <a href="privacy.html">Privacy Policy</a></footer>
-</main>
+settings. Deleting the app also removes everything it stored.</p></main>
+</div>
+<footer class="foot"><span>Antara</span><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="mailto:support@antara.me">support@antara.me</a></footer>
 </body>
 </html>
