@@ -35,7 +35,7 @@ h1, h2 { font-family: var(--serif); font-weight: 400; letter-spacing: -.012em; t
 .open h1 { font-size: clamp(46px, 6.6vw, 84px); line-height: 1.04; margin-top: clamp(20px, 7vh, 64px); }
 .open > div:first-child { padding-bottom: 120px; }
 .open p { max-width: 30em; margin: 26px 0 34px; font-size: 20px; }
-.open small { display: block; margin-top: 16px; font-size: 15px; color: #fff; }
+.open small { display: block; margin-top: 16px; font-size: 15px; color: #fff; } .open small a { color: inherit; }
 .open .phone { justify-self: center; margin-bottom: -120px; width: 330px; }
 
 .night { position: relative; z-index: 3; margin-top: -1px; background: var(--night); padding: 120px var(--edge) 40px; }
@@ -57,6 +57,11 @@ h1, h2 { font-family: var(--serif); font-weight: 400; letter-spacing: -.012em; t
 .from img { width: 56px; height: 56px; object-fit: cover; border-radius: 14px; }
 .from span { display: block; color: var(--haze); font-size: 15px; }
 
+.film { display: grid; grid-template-columns: 1.5fr 1fr; gap: 56px; align-items: center; margin-top: 120px; }
+.film a { position: relative; display: block; }
+.film img { border-radius: 24px; width: 100%; }
+.film svg { position: absolute; inset: 0; margin: auto; width: 88px; transition: transform .2s; }
+.film a:hover svg { transform: scale(1.08); }
 .joined { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; padding: 110px 0 130px; }
 .joined .phone { justify-self: center; }
 .star { position: absolute; width: 110px; height: 2px; top: 46%; right: 8%; background: linear-gradient(90deg, #fff, transparent); opacity: 0; transform: rotate(-24deg); animation: fall 14s 4s infinite; }
@@ -72,6 +77,8 @@ h1, h2 { font-family: var(--serif); font-weight: 400; letter-spacing: -.012em; t
 .row figcaption { margin-top: 22px; color: var(--slate); font-size: 17px; }
 .stay { display: grid; grid-template-columns: 1fr 1.2fr; gap: 64px; margin-bottom: 130px; }
 .stay p { margin-bottom: 18px; }
+.android { display: grid; grid-template-columns: 1fr 1.2fr; gap: 64px; margin-top: 130px; }
+.android ol { margin: 18px 0; padding-left: 1.3em; } .android li { margin-bottom: 12px; }
 .devices { display: grid; grid-template-columns: 1.25fr 1fr; gap: 64px; align-items: center; }
 .tablet { border-radius: 30px; padding: 12px; background: #05080b; box-shadow: 0 40px 70px -30px rgb(26 31 38 / .55); }
 .tablet img { border-radius: 20px; width: 100%; }
@@ -103,14 +110,16 @@ h1, h2 { font-family: var(--serif); font-weight: 400; letter-spacing: -.012em; t
 
 @media (max-width: 860px) {
   body { font-size: 17px; }
-  .open, .ask, .joined, .stay, .devices, .read { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  .open, .ask, .film, .joined, .stay, .devices, .android, .read { grid-template-columns: minmax(0, 1fr); gap: 36px; }
   .open { padding-top: 12px; } .open h1 { margin-top: 52px; } .open > div:first-child { padding-bottom: 0; } .open p { font-size: 18px; margin: 18px 0 26px; }
   .open .phone { width: 280px; margin-bottom: -150px; }
   .birds { top: 84px; left: 70%; width: 84px; } .page .birds { top: 92px; left: 70%; width: 76px; }
   .night { padding-top: 90px; } .joined { padding: 90px 0 70px; }
+  .film { margin-top: 80px; gap: 24px; } .film svg { width: 64px; }
   .row { overflow-x: auto; scroll-snap-type: x mandatory; margin: 36px calc(-1 * var(--edge)) 80px; padding: 0 var(--edge) 20px; gap: 24px; }
   .row figure { flex: 0 0 260px; scroll-snap-align: center; } .row figure:nth-child(2) { margin-top: 0; } .row .phone { width: 260px; margin-top: 4px; box-shadow: 0 0 0 1.5px #55606b; }
   .stay { margin-bottom: 80px; gap: 18px; }
+  .android { margin-top: 80px; gap: 18px; }
   .read aside { display: none; } .read { padding-top: 8px; }
   .brand { font-size: 20px; } .top { gap: 18px; padding-top: 16px; } .top nav { gap: 18px; }
   .dawn { height: 280px; }
