@@ -10,7 +10,7 @@
 <main>
 <header><a href="./">Antara</a></header>
 <h1>Privacy Policy</h1>
-<p class="muted">Effective 30 December 2026</p>
+<p class="muted">Effective 2 January 2027</p>
 
 <p>Antara is a private memory for your iPhone, iPad or Android phone. You save links, photos, PDFs, voice notes and notes, and ask
 questions about them. It is built so that what you save stays on your phone. There is no Antara server,
@@ -22,7 +22,8 @@ questions or anything about how you use the app. Where the two apps differ, this
 <li><strong>Your saves</strong> and everything Antara works out from them (text read from photos and PDFs,
 transcripts of voice notes, summaries, search indexes) are stored in the app on your phone.</li>
 <li><strong>Answers</strong> are written on your phone: on iPhone by Apple Intelligence, or by a model you choose to
-download; on Android by Gemini Nano, Google's model that runs on the phone. Your saves and questions are not sent to
+download; on Android by Gemini Nano, Google's model that runs on the phone, or, on a phone without it, by a model you
+choose to download. Your saves and questions are not sent to
 Apple, Google or anyone else for this.</li>
 <li><strong>Voice notes</strong> are transcribed on your phone. Audio is never uploaded.</li>
 <li><strong>Sign in with Apple</strong> (iPhone) is optional. If you use it, the name and email Apple shares with the app are kept in your phone's
@@ -40,20 +41,23 @@ Antara never sees it.</li>
 <p>Only in these cases, and only to the service named:</p>
 <ul>
 <li><strong>Opening a link you save.</strong> Antara fetches the page from that website to read it, as a browser
-would, without cookies. The website sees an ordinary request from your phone.</li>
+would, without cookies. For some links, such as a film on IMDb or a post on X, it asks that site's own preview service
+instead. If you tap "Check the page" under an answer, or ask for a save to be read again, the page is fetched once more; your
+question is not sent. The website sees an ordinary request from your phone.</li>
 <li><strong>Places</strong> (iPhone). To find a place you save on a map, Antara asks Apple Maps, which receives the place's
 name or coordinates. See <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
 <li><strong>iCloud backup</strong> (iPhone), if you turn it on. Your saves are encrypted on your phone (AES-GCM) with a key kept
 in your iCloud Keychain, then stored in your own private iCloud database. Apple stores the encrypted backup;
 neither Apple's servers nor we can read its contents. An iPhone and an iPad each keep a backup of their own. You can delete the backup in Antara's Settings.</li>
 <li><strong>Model downloads</strong>, if you choose one: on iPhone in Settings › Intelligence (a model to answer, to search
-by meaning, or to rank results), on Android Better search. They come from Hugging Face, which sees the download request.
+by meaning, or to rank results), on Android Better search, or a model to answer on a phone without Gemini Nano. They come from Hugging Face, which sees the download request.
 Gemini Nano is downloaded by Android itself, from Google. Nothing you save is sent.</li>
 <li><strong>Last.fm</strong> (iPhone), if you connect it with your username and API key: Antara requests your listening
 history from Last.fm.</li>
 <li><strong>Pull public info</strong>, if you turn it on. It is off until you do. Antara then looks up the films, books and songs
-you save. The title, or a film's IMDb number if you saved its link, goes to Wikidata. For the cover of a book without a
-picture, its ISBN, or its title and author, goes to Open Library, which is run by the Internet Archive. Your notes, your
+you save. The title, or a film's IMDb number if you saved its link, goes to Wikidata. If Wikidata doesn't have a book, its
+title goes to Open Library, which is run by the Internet Archive. For the cover of a book without a picture, its ISBN, or its
+title and author, goes there too. Your notes, your
 questions, who recommended something and your other saves are never sent, and neither is anything that says who you are. As
 with any website, both services see your internet address, and keep it as their own privacy policies say. What they answer is
 kept on your phone. You can turn it off at any time, and remove what was downloaded in Settings › Pull public info › What gets
